@@ -1,0 +1,6 @@
+@DemoWordToPdf_HostAddress = http://localhost:5064
+
+GET {{DemoWordToPdf_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
